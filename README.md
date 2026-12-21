@@ -1,7 +1,7 @@
 # Iris Flower Classification Using Machine Learning
 
 ## Project Overview
-This is my first Machine Learning project developed using Python and Google Colab.
+This is my first simple Machine Learning project developed using Python and Google Colab.
 
 The project predicts the species of an Iris flower using the Decision Tree Classification algorithm.
 
